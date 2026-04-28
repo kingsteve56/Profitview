@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProView Charts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">TradingView-style platform</p>
+        <h1>ProView Charts</h1>
+        <p>
+          Advanced charting with a truly generous free plan, low-cost paid tiers,
+          and a built-in AI assistant powered by ChatGPT.
+        </p>
+        <a class="button" href="#plans">See Plans</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="features" class="card-grid">
+        <article class="card">
+          <h2>Live Charts</h2>
+          <ul>
+            <li>Multi-chart layout up to 8 panels</li>
+            <li>100+ built-in indicators</li>
+            <li>Drawing suite and custom templates</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Alerts & Watchlists</h2>
+          <ul>
+            <li>Price, volume, and technical alerts</li>
+            <li>Unlimited symbols in watchlists</li>
+            <li>Email + push notifications</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>AI Assistant</h2>
+          <ul>
+            <li>Ask market questions in plain English</li>
+            <li>Strategy idea generation</li>
+            <li>One-click shortcut to ChatGPT</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="plans" class="plans">
+        <h2>Affordable plans with generous free tier</h2>
+        <div class="card-grid">
+          <article class="card plan">
+            <h3>Free</h3>
+            <p class="price">$0 / month</p>
+            <ul>
+              <li>4 charts per layout</li>
+              <li>60 indicators per chart</li>
+              <li>200 active alerts</li>
+              <li>Basic AI question assistant</li>
+            </ul>
+          </article>
+
+          <article class="card plan featured">
+            <h3>Cheap Pro</h3>
+            <p class="price">$7 / month</p>
+            <ul>
+              <li>8 charts per layout</li>
+              <li>120 indicators per chart</li>
+              <li>2,000 active alerts</li>
+              <li>Advanced AI + ChatGPT workflows</li>
+            </ul>
+          </article>
+
+          <article class="card plan">
+            <h3>Team</h3>
+            <p class="price">$19 / month</p>
+            <ul>
+              <li>Shared layouts and ideas</li>
+              <li>Role-based workspaces</li>
+              <li>Priority AI support tools</li>
+              <li>Dedicated onboarding</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="assistant">
+        <h2>Ask the AI Assistant anything</h2>
+        <p>
+          Type a question about markets, indicators, or your strategy. Use the
+          ChatGPT button for full conversational support.
+        </p>
+        <div class="chat-shell">
+          <div id="messages" class="messages" aria-live="polite"></div>
+          <form id="chat-form">
+            <label class="sr-only" for="question">Your question</label>
+            <input
+              id="question"
+              name="question"
+              type="text"
+              placeholder="Example: Explain RSI divergence with a simple strategy"
+              required
+            />
+            <button type="submit">Ask AI</button>
+            <a class="button secondary" href="https://chatgpt.com" target="_blank" rel="noreferrer">Open ChatGPT</a>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>ProView Charts © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

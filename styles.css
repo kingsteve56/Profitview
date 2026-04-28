@@ -1,0 +1,161 @@
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --panel: #161b22;
+  --accent: #3b82f6;
+  --text: #e6edf3;
+  --muted: #9ba7b4;
+  --border: #30363d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, system-ui, sans-serif;
+  background: linear-gradient(180deg, #0d1117, #0f172a 30%, #111827);
+  color: var(--text);
+}
+
+.hero {
+  padding: 4rem 1.5rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: #93c5fd;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0.2rem 0 0.8rem;
+}
+
+main,
+footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: color-mix(in srgb, var(--panel), #000 8%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card ul {
+  margin: 0;
+  padding-left: 1rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.plans {
+  margin-top: 2rem;
+}
+
+.plan.featured {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent), 0 10px 32px rgb(59 130 246 / 0.2);
+}
+
+.price {
+  color: #bfdbfe;
+  font-weight: 700;
+}
+
+.button,
+button {
+  display: inline-block;
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button.secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.assistant {
+  margin-top: 2rem;
+}
+
+.chat-shell {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 1rem;
+}
+
+.messages {
+  min-height: 140px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  background: #0b1220;
+}
+
+.msg {
+  margin: 0.5rem 0;
+}
+
+.msg.user {
+  color: #93c5fd;
+}
+
+.msg.ai {
+  color: #a7f3d0;
+}
+
+#chat-form {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: 1fr auto auto;
+}
+
+input {
+  width: 100%;
+  padding: 0.65rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0b1220;
+  color: var(--text);
+}
+
+footer {
+  color: var(--muted);
+}
+
+.sr-only {
+  position: absolute;
+  left: -10000px;
+}
+
+@media (max-width: 720px) {
+  #chat-form {
+    grid-template-columns: 1fr;
+  }
+}
